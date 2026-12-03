@@ -7,11 +7,11 @@
  *
  * @jenesis.release 25
  * @jenesis.alias io.princeofspace io.github.agustafson.princeofspace/prince-of-space-core
- * @jenesis.pin build.jenesis 0.18.2 SHA-256/18494e5406c1a6da0718318cc4037b98ba2c28ce1b1b250580e1b33afd6db7a9
- * @jenesis.pin build.jenesis/build.jenesis 0.18.2 SHA-256/18494e5406c1a6da0718318cc4037b98ba2c28ce1b1b250580e1b33afd6db7a9
+ * @jenesis.pin build.jenesis 0.19.0 SHA-256/cf72edace00bebd2115f811c9d9ed6136025661124858d919ed5ac091733eaa6
+ * @jenesis.pin build.jenesis/build.jenesis 0.19.0 SHA-256/cf72edace00bebd2115f811c9d9ed6136025661124858d919ed5ac091733eaa6
  * @jenesis.pin com.github.javaparser/javaparser-core 3.28.2 SHA-256/b5499a3b1c40b16c0671fabe478c9aafeab38160c6fde74a6c13f42d86716ecd
  * @jenesis.pin io.github.agustafson.princeofspace/prince-of-space-core 2.3.0 SHA-256/cd74d0ff8e8fa1553dcbefa9fe07709a417a7b2b371d2b13083778c41132066e
- * @jenesis.pin maven/build.jenesis/build.jenesis/pom 0.18.2 SHA-256/87abf28d19723e17aa24fa0f87aef0a82b9b0e0174cc0d9747a483a6927308a9
+ * @jenesis.pin maven/build.jenesis/build.jenesis/pom 0.19.0 SHA-256/9804588d68417ec0f0f2a16b6adc580a05e3764c5413a874f043bb0dbf75509e
  * @jenesis.pin maven/com.github.javaparser/javaparser-core/pom 3.28.2 SHA-256/87d2b333dfec96896d5a49e80a95b92ef572f610e848276b45eaa061e05b4132
  * @jenesis.pin maven/com.github.javaparser/javaparser-parent/pom 3.28.2 SHA-256/0358ce75bca1a54c141e16b7f1621e973fa177ddf64fe02b0f38df23ad400543
  * @jenesis.pin maven/io.github.agustafson.princeofspace/prince-of-space-core/pom 2.3.0 SHA-256/22bb5e09b8bdde300bc59f4e85904d9977593f452065c526ca0bcbc20758f409

@@ -24,7 +24,7 @@ public class CodeNarcModule implements BuildExecutorModule {
 
     public static final String CHECK = "check";
     private static final String REQUIRED = "required", DEPENDENCIES = "dependencies";
-    static final String STRICT = "strict.codenarc";
+    static final String STRICT = "codenarc.strict";
     private static final String REPORT = BuildStep.REPORTS + "codenarc/codenarc-report.xml";
 
     private final Dependencies dependencies;
@@ -125,7 +125,7 @@ public class CodeNarcModule implements BuildExecutorModule {
             requires.setProperty(tool + "/runtime/maven/org.apache.groovy/groovy/RELEASE", "");
             requires.setProperty(tool + "/runtime/maven/org.slf4j/slf4j-simple/RELEASE", "");
             requires.store(context.next().resolve(BuildStep.REQUIRES));
-            return CompletableFuture.completedStage(new BuildStepResult(true));
+            return CompletableFuture.completedStage(new BuildStepResult());
         }
     }
 

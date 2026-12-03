@@ -8,11 +8,11 @@
  * @jenesis.release 25
  * @jenesis.alias org.jacoco.cli org.jacoco/org.jacoco.cli
  * @jenesis.pin args4j/args4j 2.0.28 SHA-256/11b029a602e787e2bc08eb3b77eda1a4f5e8b263d22e3c5d6220cd5c51f30b18
- * @jenesis.pin build.jenesis 0.18.2 SHA-256/18494e5406c1a6da0718318cc4037b98ba2c28ce1b1b250580e1b33afd6db7a9
- * @jenesis.pin build.jenesis/build.jenesis 0.18.2 SHA-256/18494e5406c1a6da0718318cc4037b98ba2c28ce1b1b250580e1b33afd6db7a9
+ * @jenesis.pin build.jenesis 0.19.0 SHA-256/cf72edace00bebd2115f811c9d9ed6136025661124858d919ed5ac091733eaa6
+ * @jenesis.pin build.jenesis/build.jenesis 0.19.0 SHA-256/cf72edace00bebd2115f811c9d9ed6136025661124858d919ed5ac091733eaa6
  * @jenesis.pin maven/args4j/args4j-site/pom 2.0.28 SHA-256/79e151fb939f6c9c8d8f9ae59e5b0e7a862dd5a699b4d4954704e7ce25d4fac8
  * @jenesis.pin maven/args4j/args4j/pom 2.0.28 SHA-256/1f821c93660b7fa573692c305ca97092eab647cefeccfcb3f54771117c3737d3
- * @jenesis.pin maven/build.jenesis/build.jenesis/pom 0.18.2 SHA-256/87abf28d19723e17aa24fa0f87aef0a82b9b0e0174cc0d9747a483a6927308a9
+ * @jenesis.pin maven/build.jenesis/build.jenesis/pom 0.19.0 SHA-256/9804588d68417ec0f0f2a16b6adc580a05e3764c5413a874f043bb0dbf75509e
  * @jenesis.pin maven/org.jacoco/org.jacoco.build/pom 0.8.15 SHA-256/3a2c89f80c2ab9caf1b403a62da4bcbd909ee52ea53747391267a5cdc968c123
  * @jenesis.pin maven/org.jacoco/org.jacoco.cli/pom 0.8.15 SHA-256/4ac5b19df40287e167afdc6dba956d7cf79a694d748c0b69b53ba115dd3be670
  * @jenesis.pin maven/org.jacoco/org.jacoco.core/pom 0.8.15 SHA-256/7b283b35bb2bda3b827b4da89ce968d257d1d98dd8594d7c8cb5b2f6d8cd9b15
