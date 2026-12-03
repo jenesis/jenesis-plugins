@@ -168,11 +168,13 @@ public class JReleaserModuleTest {
     private record Stored(List<String> identities) implements BuildExecutorCache {
 
         @Override
-        public Optional<BuildStepResult> fetch(Executor executor,
-                                               String identity,
-                                               byte[] step,
-                                               SequencedMap<String, Map<Path, byte[]>> inputs,
-                                               Path target) {
+        public Optional<Map<Path, byte[]>> fetch(Executor executor,
+                                                 String identity,
+                                                 byte[] step,
+                                                 SequencedMap<String, Map<Path, byte[]>> inputs,
+                                                 SequencedMap<String, Path> folders,
+                                                 Path target,
+                                                 String digest) {
             return Optional.empty();
         }
 
